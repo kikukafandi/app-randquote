@@ -48,7 +48,7 @@ public class MainActivity extends AppCompatActivity {
                 URL url = new URL("https://api.api-ninjas.com/v1/quotes");
                 HttpURLConnection connection = (HttpURLConnection) url.openConnection();
                 connection.setRequestMethod("GET");
-                connection.setRequestProperty("X-Api-Key", "dzxDLCl8J66mPdqfkjkEkA==dJX3vjDiGuqRm6u5");
+                connection.setRequestProperty("X-Api-Key", "YOUR_API_KEY");
 
                 BufferedReader reader = new BufferedReader(
                         new InputStreamReader(connection.getInputStream())
