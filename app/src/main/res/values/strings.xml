@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">randomquote</string>
+    <string name="main_text">Tekan tombol untuk mendapatkan kutipan</string>
+    <string name="button_text">Kata-kata Hari Ini</string><!-- strings.xml -->
+    <string name="error_message">Error: %1$s</string>
+    <string name="error_conn">Gagal Koneksi : %1$s</string>
+</resources>
